@@ -1,7 +1,7 @@
 # PDF AI Assistant | Knowledge Workbench
 
 A local portfolio prototype for turning PDF expert documents into a searchable, reviewable knowledge base.
-It extends Einojuhani Nurmi's PDF AI Assistant with document ownership, review dates, metadata quality checks,
+It extends my PDF AI Assistant with document ownership, review dates, metadata quality checks,
 duplicate detection, traceable retrieval and validated source identifiers.
 
 ## Quick start
